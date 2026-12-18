@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="12" y1="10" x2="108" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e62b8"/>
+      <stop offset="100%" stop-color="#0d356b"/>
+    </linearGradient>
+    <linearGradient id="swoosh" x1="10" y1="95" x2="112" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17b8d4"/>
+      <stop offset="100%" stop-color="#58e3f5"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 26 C42 26 78 18 100 10 L108 82 C78 96 42 96 20 88 Z" fill="url(#sky)"/>
+  <g fill="#ffffff">
+    <rect x="27" y="54" width="12" height="33" rx="1"/>
+    <rect x="42" y="39" width="13" height="48" rx="1"/>
+    <rect x="58" y="45" width="12" height="42" rx="1"/>
+    <rect x="73" y="34" width="13" height="53" rx="1"/>
+    <rect x="89" y="25" width="11" height="59" rx="1"/>
+  </g>
+  <g fill="#1652a0" opacity="0.72">
+    <rect x="30" y="60" width="2.5" height="3"/><rect x="34.5" y="60" width="2.5" height="3"/>
+    <rect x="30" y="67" width="2.5" height="3"/><rect x="34.5" y="67" width="2.5" height="3"/>
+    <rect x="45" y="45" width="2.5" height="3"/><rect x="50" y="45" width="2.5" height="3"/>
+    <rect x="45" y="52" width="2.5" height="3"/><rect x="50" y="52" width="2.5" height="3"/>
+    <rect x="45" y="59" width="2.5" height="3"/><rect x="50" y="59" width="2.5" height="3"/>
+    <rect x="61" y="51" width="2.5" height="3"/><rect x="65.5" y="51" width="2.5" height="3"/>
+    <rect x="61" y="58" width="2.5" height="3"/><rect x="65.5" y="58" width="2.5" height="3"/>
+    <rect x="76" y="40" width="2.5" height="3"/><rect x="81" y="40" width="2.5" height="3"/>
+    <rect x="76" y="47" width="2.5" height="3"/><rect x="81" y="47" width="2.5" height="3"/>
+    <rect x="76" y="54" width="2.5" height="3"/><rect x="81" y="54" width="2.5" height="3"/>
+    <rect x="92" y="31" width="2.5" height="3"/><rect x="95.5" y="31" width="2.5" height="3"/>
+    <rect x="92" y="38" width="2.5" height="3"/><rect x="95.5" y="38" width="2.5" height="3"/>
+    <rect x="92" y="45" width="2.5" height="3"/><rect x="95.5" y="45" width="2.5" height="3"/>
+  </g>
+  <path d="M10 92 C44 106 86 104 114 82 C92 98 50 98 16 86 Z" fill="url(#swoosh)"/>
+</svg>

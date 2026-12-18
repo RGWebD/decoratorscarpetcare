@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none">
+  <circle cx="90" cy="90" r="84" fill="#f7f5f0" stroke="#0b1c2d" stroke-width="4"/>
+  <circle cx="90" cy="90" r="50" fill="#1652a0"/>
+  <!-- 4 lifering crimson bands -->
+  <path d="M58 14 A84 84 0 0 1 122 14 L109 44 A50 50 0 0 0 71 44 Z" fill="#c8292e"/>
+  <path d="M166 58 A84 84 0 0 1 166 122 L136 109 A50 50 0 0 0 136 71 Z" fill="#c8292e"/>
+  <path d="M122 166 A84 84 0 0 1 58 166 L71 136 A50 50 0 0 0 109 136 Z" fill="#c8292e"/>
+  <path d="M14 122 A84 84 0 0 1 14 58 L44 71 A50 50 0 0 0 44 109 Z" fill="#c8292e"/>
+  <circle cx="90" cy="90" r="84" stroke="#0b1c2d" stroke-width="4" fill="none"/>
+  <circle cx="90" cy="90" r="50" stroke="#ffffff" stroke-width="3" fill="none"/>
+  <text x="90" y="79" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-weight="800" font-size="11" letter-spacing="1.2">SAVING</text>
+  <text x="90" y="94" text-anchor="middle" fill="#58e3f5" font-family="Arial,sans-serif" font-weight="800" font-size="11.5" letter-spacing="1.1">CARPETS</text>
+  <text x="90" y="111" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-weight="700" font-size="10" letter-spacing="1.6">SINCE 1981</text>
+</svg>

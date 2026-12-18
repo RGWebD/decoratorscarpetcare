@@ -1,0 +1,20 @@
+# Decorator's Carpet Care, Inc.
+Commercial and residential carpet cleaning, office seating and fabric panel cleaning, and ceramic tile and grout cleaning in Orange Park and the Jacksonville, FL metro area since 1981.
+
+- Owner: Stan Kowalski
+- Phone: (904) 215-9288
+- Email: sales@decoratorscarpetcare.com
+- Mailing Address: 1335 Kingsley Ave #203, Orange Park, FL 32073 (PO Box 1688, Orange Park, FL 32067-1688)
+- Google Rating: 5.0 / 5.0 (37 reviews)
+- Free On-Site Inspection & Sample Clean: Available with no cost and no obligation.
+
+## Pages
+- https://rgwebd.github.io/decoratorscarpetcare/
+- https://rgwebd.github.io/decoratorscarpetcare/carpet-cleaning.html
+- https://rgwebd.github.io/decoratorscarpetcare/upholstery-panels.html
+- https://rgwebd.github.io/decoratorscarpetcare/tile-grout.html
+- https://rgwebd.github.io/decoratorscarpetcare/home-care.html
+- https://rgwebd.github.io/decoratorscarpetcare/why-us.html
+- https://rgwebd.github.io/decoratorscarpetcare/gallery.html
+- https://rgwebd.github.io/decoratorscarpetcare/reviews.html
+- https://rgwebd.github.io/decoratorscarpetcare/contact.html
