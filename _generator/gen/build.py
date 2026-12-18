@@ -23,7 +23,15 @@ HOME_SVC_IMG = {
 }
 
 # 4 unique slides for Home Floor-Pass Viewer (zero overlap with HOME_SVC_IMG or Before/After)
-HOME_PASSES = [p for p in HERO_PASSES if p["img"] != "assets/img/office-reception.webp"]
+# Pass 01 must be carpet to match the "Saving Carpets Since 1981" headline (Reese, Dec 18 2026).
+_HOME_ORDER = [
+    "assets/img/office-carpet-desk.webp",   # sharpest carpet job (1500x2000 source)
+    "assets/img/carpet-wand-lines.webp",
+    "assets/img/tile-waterline.webp",
+    "assets/img/tile-extractor-pass.webp",
+]
+_BY_IMG = {p["img"]: p for p in HERO_PASSES}
+HOME_PASSES = [_BY_IMG[k] for k in _HOME_ORDER]
 for idx, p in enumerate(HOME_PASSES, 1):
     p = dict(p)
     p["code"] = f"PASS 0{idx} / 0{len(HOME_PASSES)}"
